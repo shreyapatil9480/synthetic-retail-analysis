@@ -4,7 +4,7 @@ This repository contains a **self‑contained data analytics project** designed 
 
 ## Project Overview
 
-- **Synthetic dataset (`data/synthetic_sales_data.csv`):** A CSV file with 1,000 rows representing customer transactions. Each row includes demographic information (age, gender, region), order details (date, product category, quantity, unit price), and behavioral features (loyalty status, promo usage, repeat purchase). The data is fully synthetic and safe for public use.
+- "**Synthetic dataset (synthetic_sales_data.csv)**:" A CSV file with 1,000 rows representing customer transactions. Each row includes demographic information (age, gender, region), order details (date, product category, quantity, unit price), and behavioral features (loyalty status, promo usage, repeat purchase). The data is fully synthetic and safe for public use.purchase). The data is fully synthetic and safe for public use.
 - **Exploratory analysis notebook (`analysis.ipynb`):** A Jupyter notebook that walks through data loading, summary statistics, visualization of key patterns, and correlation analysis.
 - **Predictive models:** The notebook demonstrates:
   - A **Linear Regression** model to estimate total sales based on customer and order attributes.
